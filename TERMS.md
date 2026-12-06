@@ -1,6 +1,6 @@
 # AEGIX — Condiciones del Servicio / Terms of Service
 
-Borrador para revisión del operador antes de la apertura pública / Draft for operator review before public launch.
+Actualización / Updated: 6 de diciembre de 2026 / December 6, 2026.
 Aplicación / Application: AEGIX (1576722522051707013).
 Operador / Operator: equipo de desarrollo AEGIX (AdonisJared).
 
